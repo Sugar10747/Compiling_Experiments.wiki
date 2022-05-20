@@ -14,3 +14,8 @@ Welcome to the Compiling_Experiments wiki!
 
 # Exp2/3
 
+# 周报
+## 第十三周
+19074518王梓龙：
+补全了正则表达式的文法（错误八进制和十六进制），参与了部分Flex输入文件input.l的编写（主要是正则表达式部分），整理仓库并汇总了文档、源程序。
+
